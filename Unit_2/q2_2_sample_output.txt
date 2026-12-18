@@ -1,0 +1,58 @@
+
+===== FUNCTIONAL PIPELINE & RECURSIVE TOOLKIT =====
+ 1. Recursion: Fibonacci, factorial, list sum, binary search
+ 2. Default & keyword arguments (price calculator)
+ 3. Local vs global scope demo
+ 4. Lambda + filter + map pipeline
+ 0. Exit
+Choice:   n for Fibonacci / factorial (0-25):   fibonacci(10) = 55
+  factorial(10) = 3628800
+  Numbers (space/comma separated, Enter for sample):   Using sample list: [42, 7, 19, 3, 88, 25, 61]
+  list_sum([42, 7, 19, 3, 88, 25, 61]) = 245
+  Search target (integer):   Sorted list: [3, 7, 19, 25, 42, 61, 88]
+  binary_search for 61: found at index 5
+  [tracker] 'recursion toolkit' done | total operations so far = 1
+
+===== FUNCTIONAL PIPELINE & RECURSIVE TOOLKIT =====
+ 1. Recursion: Fibonacci, factorial, list sum, binary search
+ 2. Default & keyword arguments (price calculator)
+ 3. Local vs global scope demo
+ 4. Lambda + filter + map pipeline
+ 0. Exit
+Choice:   Enter item price:   final_price(price)                         -> Rs. 1,417.50
+  final_price(price, 20)                     -> Rs. 1,260.00
+  final_price(price, tax=18)                 -> Rs. 1,593.00
+  final_price(price=price, discount=25, tax=12, currency='INR') -> INR 1,260.00
+  [tracker] 'default/keyword arguments' done | total operations so far = 2
+
+===== FUNCTIONAL PIPELINE & RECURSIVE TOOLKIT =====
+ 1. Recursion: Fibonacci, factorial, list sum, binary search
+ 2. Default & keyword arguments (price calculator)
+ 3. Local vs global scope demo
+ 4. Lambda + filter + map pipeline
+ 0. Exit
+Choice:   Inside function  : local_counter = 999, global total_operations = 2
+  inner() returned 'inner-local', while enclosing shadow is still 'local'
+  [tracker] 'scope demo' done | total operations so far = 3
+
+===== FUNCTIONAL PIPELINE & RECURSIVE TOOLKIT =====
+ 1. Recursion: Fibonacci, factorial, list sum, binary search
+ 2. Default & keyword arguments (price calculator)
+ 3. Local vs global scope demo
+ 4. Lambda + filter + map pipeline
+ 0. Exit
+Choice:   Numbers (space/comma separated, Enter for sample):   Using sample list: [12, -7, 5, 18, -3, 24, 9, 30, -15, 16, 7, 40]
+  Discount percent for the price map (0-90):   Original            : [12, -7, 5, 18, -3, 24, 9, 30, -15, 16, 7, 40]
+  Negatives removed   : [12, 5, 18, 24, 9, 30, 16, 7, 40]
+  Even values         : [12, 18, 24, 30, 16, 40]
+  Discounted (20%)   : [9.6, 4.0, 14.4, 19.2, 7.2, 24.0, 12.8, 5.6, 32.0]
+  Squares of evens    : [144, 324, 576, 900, 256, 1600]
+  [tracker] 'lambda/filter/map pipeline' done | total operations so far = 4
+
+===== FUNCTIONAL PIPELINE & RECURSIVE TOOLKIT =====
+ 1. Recursion: Fibonacci, factorial, list sum, binary search
+ 2. Default & keyword arguments (price calculator)
+ 3. Local vs global scope demo
+ 4. Lambda + filter + map pipeline
+ 0. Exit
+Choice: Exiting. Total operations performed: 4

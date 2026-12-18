@@ -1,0 +1,67 @@
+1D array shape : (120,)
+Daily matrix   : (30, 4)  (30 days x 4 stores)
+Period view    : (3, 10, 4)  (3 ten-day periods x 10 days x 4 stores)
+
+=== COLUMN-WISE (per store) ===
+Store              Sum        Mean         Std  Best day
+Mumbai    1,726,265.25   57,542.18   16,610.88        24
+Delhi     1,708,583.94   56,952.80   18,036.34        17
+Pune      1,620,455.72   54,015.19   18,758.53         3
+Raipur    1,585,263.74   52,842.12   19,287.68         9
+
+=== ROW-WISE (per day, first 5 days) ===
+Day           Total        Mean         Std  Best store
+1        195,963.19   48,990.80   11,661.99       Delhi
+2        235,955.28   58,988.82   21,020.53        Pune
+3        278,652.99   69,663.25   18,613.74        Pune
+4        271,075.64   67,768.91    8,258.35      Raipur
+5        170,399.77   42,599.94    5,788.12      Mumbai
+
+Best overall day   : day 19
+Best overall store : Mumbai
+
+=== SLICES ===
+First 3 days, all stores:
+ [[32525.44 64793.92 52708.79 45935.04]
+ [44844.21 75336.28 83360.07 32414.72]
+ [65694.94 40881.19 87687.35 84389.51]]
+Last 2 days, stores 1 and 3:
+ [[66801.5  39599.42]
+ [25873.66 36218.88]]
+Every 7th day, Pune only: [33677.83 52897.96 54115.41 65905.72]
+Period-wise mean per store (weekly view, mean over days):
+[[55283.92 54690.85 58121.8  56878.97]
+ [60187.96 60617.92 47808.38 51629.19]
+ [57154.64 55549.63 56115.39 50018.22]]
+
+=== OUTLIERS (> 90th percentile = 82,402.07) ===
+Count: 12
+  Day  2, Pune   : 83,360.07
+  Day  3, Pune   : 87,687.35
+  Day  3, Raipur : 84,389.51
+  Day  9, Raipur : 86,277.39
+  Day 10, Pune   : 83,031.47
+  Day 17, Mumbai : 83,329.29
+  Day 17, Delhi  : 89,281.53
+  Day 19, Delhi  : 87,092.51
+  Day 20, Delhi  : 86,294.35
+  Day 23, Pune   : 84,287.78
+  Day 24, Mumbai : 85,948.46
+  Day 25, Delhi  : 84,208.43
+
+=== BROADCASTING ===
+Day-1 percentage share per store : [16.6  33.06 26.9  23.44]
+Day-1 share of store's 30-day sum: [1.884 3.792 3.253 2.898]
+Store tax rates                  : [0.18 0.12 0.05 0.08]
+Day-1 after-tax sales            : [26670.86 57018.65 50073.35 42260.24]
+
+=== INVALID VALUE REPLACEMENT ===
+Invalid entries found: 4
+Per-store masked medians: [59436.42 54638.08 54403.83 48198.34]
+  Day  3, Mumbai : -1.0 -> 59,436.42
+  Day 10, Delhi  : nan -> 54,638.08
+  Day 18, Raipur : -500.0 -> 48,198.34
+  Day 26, Pune   : nan -> 54,403.83
+Any invalid left? False
+
+Cleaned matrix saved to /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_4/sales_matrix.csv

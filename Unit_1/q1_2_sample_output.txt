@@ -1,0 +1,31 @@
+Paragraph & Password Auditor
+Enter a paragraph (press Enter to use the sample text):
+> Using sample text:
+Madam Anna drove her level racer at noon. Contact us at ankush.sharma@example.com or call +91-9876543210 today! Is this the best deal? Wow, what a refreshing day.
+
+------ PARAGRAPH REPORT ------
+Word count     : 26
+Sentence count : 4
+Character breakdown:
+  Uppercase : 5
+  Lowercase : 110
+  Digits    : 12
+  Spaces    : 25
+  Special   : 10
+  Total     : 162
+Palindrome words : ['anna', 'level', 'madam', 'noon', 'wow']
+Each word reversed : madaM annA evord reh level recar ta .noon tcatnoC su ta moc.elpmaxe@amrahs.hsukna ro llac 0123456789-19+ !yadot sI siht eht tseb ?laed ,woW tahw a gnihserfer .yad
+Word order reversed: day. refreshing a what Wow, deal? best the this Is today! +91-9876543210 call or ankush.sharma@example.com at us Contact noon. at racer level her drove Anna Madam
+Masked preview (email / phone):
+  Email : a***********a@example.com
+  Phone : ********3210
+
+Enter a password to audit: 
+------ PASSWORD AUDIT ------
+Password preview : P***********6
+  [PASS] Length >= 10
+  [PASS] Mixed case (upper + lower)
+  [PASS] Contains a digit
+  [PASS] Contains a symbol
+  [PASS] No spaces
+Score : 5/5  ->  STRONG

@@ -1,0 +1,20 @@
+Created /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_4/students.csv with 12 records.
+
+Overall: {'count': 12, 'mean': 71.88, 'min': 35.5, 'max': 95.0}
+
+Per branch:
+  CE   count=3  mean=61.17  min=38.0  max=81.0
+  CSE  count=3  mean=87.67  min=83.5  max=91.0
+  ECE  count=3  mean=82.0  min=72.0  max=95.0
+  ME   count=3  mean=56.67  min=35.5  max=76.5
+
+Students with score >= 75.0: 7
+   1 Aarav Mehta   CSE  88.5
+   4 Sneha Patel   CSE  91.0
+   6 Ishita Rao    ECE  79.0
+   8 Meera Nair    CSE  83.5
+  10 Pooja Joshi   ECE  95.0
+  11 Manish Yadav  ME   76.5
+  12 Tanvi Gupta   CE   81.0
+
+Exported: students.json, students.xml, students_report.html

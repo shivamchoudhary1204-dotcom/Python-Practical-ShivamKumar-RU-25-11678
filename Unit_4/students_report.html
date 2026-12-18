@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Student Performance Report</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; background: #f4f6fb; color: #222; margin: 0; padding: 30px; }
+  h1 { text-align: center; color: #1f3a93; }
+  h2 { color: #1f3a93; border-bottom: 2px solid #1f3a93; padding-bottom: 4px; margin-top: 32px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+  th { background: #1f3a93; color: #fff; padding: 10px; text-align: left; }
+  td { padding: 8px 10px; border-bottom: 1px solid #e3e6ef; }
+  tr:nth-child(even) { background: #f8f9fd; }
+  tr.hi td { background: #e6f7ec; font-weight: 600; }
+  .cards { display: flex; gap: 16px; flex-wrap: wrap; }
+  .card { flex: 1; min-width: 140px; background: #fff; padding: 16px; border-radius: 8px;
+           box-shadow: 0 2px 6px rgba(0,0,0,.1); text-align: center; }
+  .card b { display: block; font-size: 1.6em; color: #1f3a93; }
+  footer { text-align: center; margin-top: 30px; color: #777; font-size: .85em; }
+</style>
+</head>
+<body>
+<h1>Student Performance Report</h1>
+<div class="cards">
+  <div class="card"><b>12</b>Students</div>
+  <div class="card"><b>71.88</b>Mean score</div>
+  <div class="card"><b>35.5</b>Minimum</div>
+  <div class="card"><b>95.0</b>Maximum</div>
+</div>
+<h2>Branch-wise summary</h2>
+<table><tr><th>Branch</th><th>Count</th><th>Mean</th><th>Min</th><th>Max</th></tr>
+<tr><td>CE</td><td>3</td><td>61.17</td><td>38.0</td><td>81.0</td></tr>
+<tr><td>CSE</td><td>3</td><td>87.67</td><td>83.5</td><td>91.0</td></tr>
+<tr><td>ECE</td><td>3</td><td>82.0</td><td>72.0</td><td>95.0</td></tr>
+<tr><td>ME</td><td>3</td><td>56.67</td><td>35.5</td><td>76.5</td></tr>
+</table>
+<h2>Students scoring at or above 75.0</h2>
+<table><tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr>
+<tr><td>1</td><td>Aarav Mehta</td><td>CSE</td><td>88.5</td><td>Pass</td></tr>
+<tr><td>4</td><td>Sneha Patel</td><td>CSE</td><td>91.0</td><td>Pass</td></tr>
+<tr><td>6</td><td>Ishita Rao</td><td>ECE</td><td>79.0</td><td>Pass</td></tr>
+<tr><td>8</td><td>Meera Nair</td><td>CSE</td><td>83.5</td><td>Pass</td></tr>
+<tr><td>10</td><td>Pooja Joshi</td><td>ECE</td><td>95.0</td><td>Pass</td></tr>
+<tr><td>11</td><td>Manish Yadav</td><td>ME</td><td>76.5</td><td>Pass</td></tr>
+<tr><td>12</td><td>Tanvi Gupta</td><td>CE</td><td>81.0</td><td>Pass</td></tr>
+</table>
+<h2>All records</h2>
+<table><tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr>
+<tr class="hi"><td>1</td><td>Aarav Mehta</td><td>CSE</td><td>88.5</td><td>Pass</td></tr>
+<tr class=""><td>2</td><td>Diya Sharma</td><td>ECE</td><td>72.0</td><td>Pass</td></tr>
+<tr class=""><td>3</td><td>Rohan Verma</td><td>ME</td><td>35.5</td><td>Fail</td></tr>
+<tr class="hi"><td>4</td><td>Sneha Patel</td><td>CSE</td><td>91.0</td><td>Pass</td></tr>
+<tr class=""><td>5</td><td>Karan Singh</td><td>CE</td><td>64.5</td><td>Pass</td></tr>
+<tr class="hi"><td>6</td><td>Ishita Rao</td><td>ECE</td><td>79.0</td><td>Pass</td></tr>
+<tr class=""><td>7</td><td>Vivek Kumar</td><td>ME</td><td>58.0</td><td>Pass</td></tr>
+<tr class="hi"><td>8</td><td>Meera Nair</td><td>CSE</td><td>83.5</td><td>Pass</td></tr>
+<tr class=""><td>9</td><td>Arjun Das</td><td>CE</td><td>38.0</td><td>Fail</td></tr>
+<tr class="hi"><td>10</td><td>Pooja Joshi</td><td>ECE</td><td>95.0</td><td>Pass</td></tr>
+<tr class="hi"><td>11</td><td>Manish Yadav</td><td>ME</td><td>76.5</td><td>Pass</td></tr>
+<tr class="hi"><td>12</td><td>Tanvi Gupta</td><td>CE</td><td>81.0</td><td>Pass</td></tr>
+</table>
+<footer>Generated on 18-Dec-2026 08:24:30 | Shivam Kumar (RU-25-11678)</footer>
+</body>
+</html>

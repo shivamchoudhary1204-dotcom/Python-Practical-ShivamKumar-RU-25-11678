@@ -1,0 +1,15 @@
+Month  Revenue  Expenses  Ad_Spend  Profit
+  Jan      520       430        35      90
+  Feb      548       445        38     103
+  Mar      590       470        45     120
+  Apr      615       488        48     127
+  May      640       500        52     140
+  Jun      672       520        58     152
+  Jul      700       545        62     155
+  Aug      685       540        57     145
+  Sep      725       565        66     160
+  Oct      780       600        75     180
+  Nov      840       640        88     200
+  Dec      910       690        95     220
+
+Dashboard saved as /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_5/dashboard.png

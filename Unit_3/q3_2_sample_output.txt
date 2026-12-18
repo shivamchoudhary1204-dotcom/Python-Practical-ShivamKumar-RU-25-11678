@@ -1,0 +1,28 @@
+--- Individual employee info (polymorphic display_info) ---
+[E101] Rahul Verma | Engineering | FullTimeEmployee | Monthly pay: Rs. 83,000.00
+[E102] Priya Singh | HR | FullTimeEmployee | Monthly pay: Rs. 59,200.00
+[E103] Amit Kumar | Finance | FullTimeEmployee | Monthly pay: Rs. 67,600.00
+[P201] Neha Gupta | Design | PartTimeEmployee | Monthly pay: Rs. 36,000.00
+[P202] Sourav Das | Support | PartTimeEmployee | Monthly pay: Rs. 28,800.00
+[I301] Ankit Raj | Engineering | Intern | Monthly pay: Rs. 13,800.00
+[I302] Sana Khan | Marketing | Intern | Monthly pay: Rs. 9,360.00
+
+============================================================================================================
+                                           MONTHLY PAYROLL REPORT                                           
+============================================================================================================
+ID     Name              Department   Role              Details                               Salary (Rs.)
+------------------------------------------------------------------------------------------------------------
+E101   Rahul Verma       Engineering  FullTimeEmployee  HRA 20%, DA 10%, bonus 5,000             83,000.00
+E102   Priya Singh       HR           FullTimeEmployee  HRA 18%, DA 8%, bonus 2,500              59,200.00
+E103   Amit Kumar        Finance      FullTimeEmployee  HRA 20%, DA 10%, bonus 0                 67,600.00
+P201   Neha Gupta        Design       PartTimeEmployee  80 hrs @ Rs. 450                         36,000.00
+P202   Sourav Das        Support      PartTimeEmployee  96 hrs @ Rs. 300                         28,800.00
+I301   Ankit Raj         Engineering  Intern            stipend 15,000, attendance 92%           13,800.00
+I302   Sana Khan         Marketing    Intern            stipend 12,000, attendance 78%            9,360.00
+------------------------------------------------------------------------------------------------------------
+Subtotal - FullTimeEmployee                                                                       209,800.00
+Subtotal - PartTimeEmployee                                                                        64,800.00
+Subtotal - Intern                                                                                  23,160.00
+============================================================================================================
+TOTAL MONTHLY EXPENDITURE                                                                         297,760.00
+============================================================================================================

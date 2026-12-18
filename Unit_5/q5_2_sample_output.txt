@@ -1,0 +1,48 @@
+=== STUDENT DATA ===
+ Roll   Name  Maths  Physics  Chemistry  English  Programming  Total  Percentage Grade
+    1  Aarav     53       61         63       58           56    291        58.2     D
+    2   Diya     93       99         92       88           96    468        93.6     A
+    3  Rohan     96       88         94       98           89    465        93.0     A
+    4  Sneha     50       58         58       63           47    276        55.2     D
+    5  Karan     55       54         48       61           64    282        56.4     D
+    6 Ishita     50       65         61       60           58    294        58.8     D
+    7  Vivek     84       68         82       82           65    381        76.2     B
+    8  Meera     67       63         70       62           65    327        65.4     C
+    9  Arjun     83       75         85       80           84    407        81.4     B
+   10  Pooja     25       37         33       28           33    156        31.2     F
+   11 Manish    100      100         86      100          100    486        97.2     A
+   12  Tanvi     63       57         73       55           68    316        63.2     C
+   13  Rahul     89       68         77       70           81    385        77.0     B
+   14  Priya     74       77         51       59           68    329        65.8     C
+   15   Amit     69       61         53       60           58    301        60.2     C
+   16   Neha     74       70         78       77           75    374        74.8     C
+   17 Sourav     81       73         79       91           81    405        81.0     B
+   18  Ankit     52       71         66       77           62    328        65.6     C
+   19   Sana     60       53         72       81           57    323        64.6     C
+   20  Kabir     75       84         74       78           77    388        77.6     B
+   21   Riya     50       56         49       55           46    256        51.2     D
+   22   Yash     38       21         26       41           32    158        31.6     F
+   23  Nisha     78       78         83       80           81    400        80.0     B
+   24    Dev     52       48         47       49           45    241        48.2     D
+
+=== SUBJECT AVERAGES ===
+Maths          67.12
+Physics        66.04
+Chemistry      66.67
+English        68.88
+Programming    66.17
+
+=== GRADE COUNTS ===
+Grade
+A    3
+B    6
+C    7
+D    6
+F    2
+
+Topper: Manish with 486 marks (97.2%)
+
+Saved: /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_5/student_performance.csv
+Saved: /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_5/bar_chart.png
+Saved: /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_5/grade_pie.png
+Saved: /home/claude/Python-Practical-ShivamKumar-RU-25-11678/Unit_5/percentage_histogram.png

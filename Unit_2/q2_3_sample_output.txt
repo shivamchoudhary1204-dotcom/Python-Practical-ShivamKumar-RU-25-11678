@@ -1,0 +1,225 @@
+Scientific Calculator (math module)
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   First number:   Second number:   Result: 5
+  [AUDIT] Attempt #1 | operation=Add | status=SUCCESS | history entries=1
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Dividend:   Divisor:   [Math Error] Division by zero is not allowed.
+  [AUDIT] Attempt #2 | operation=Divide | status=FAILED | history entries=1
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Dividend:   Divisor:   [Math Error] Division by zero is not allowed.
+  [AUDIT] Attempt #3 | operation=Divide | status=FAILED | history entries=1
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Number:   [Math Error] Square root of a negative number (-9.0) is not real.
+  [AUDIT] Attempt #4 | operation=Square root | status=FAILED | history entries=1
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Number:   Result: 7
+  [AUDIT] Attempt #5 | operation=Square root | status=SUCCESS | history entries=2
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Number:   [Input/Domain Error] math domain error
+  [AUDIT] Attempt #6 | operation=Natural log (ln) | status=FAILED | history entries=2
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Number:   Base:   Result: 3
+  [AUDIT] Attempt #7 | operation=Log (custom base) | status=SUCCESS | history entries=3
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Base:   Exponent:   [Math Error] Result is too large to represent (overflow).
+  [AUDIT] Attempt #8 | operation=Power (a^b) | status=FAILED | history entries=3
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Angle in degrees:   [Input/Domain Error] tan(90.0) is undefined.
+  [AUDIT] Attempt #9 | operation=tan (degrees) | status=FAILED | history entries=3
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Angle in degrees:   [Input/Domain Error] could not convert string to float: 'abc'
+  [AUDIT] Attempt #10 | operation=sin (degrees) | status=FAILED | history entries=3
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option:   Angle in degrees:   Result: 0.5773502692
+  [AUDIT] Attempt #11 | operation=tan (degrees) | status=SUCCESS | history entries=4
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option: 
+--- Calculation History ---
+ 1. [08:24:30] Add(2, 3) = 5
+ 2. [08:24:30] Square root(49) = 7
+ 3. [08:24:30] Log (custom base)(8, 2) = 3
+ 4. [08:24:30] tan (degrees)(30) = 0.5773502692
+
+===== SCIENTIFIC CALCULATOR =====
+  1. Add
+  2. Subtract
+  3. Multiply
+  4. Divide
+  5. Power (a^b)
+  6. Square root
+  7. Natural log (ln)
+  8. Log (custom base)
+  9. sin (degrees)
+ 10. cos (degrees)
+ 11. tan (degrees)
+ 12. View history
+  0. Exit
+Choose an option: Exiting. Total successful calculations stored: 4

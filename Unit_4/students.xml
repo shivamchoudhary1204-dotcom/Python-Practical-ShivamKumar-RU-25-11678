@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report generated_at="2026-12-18T08:24:30">
+  <summary>
+    <count>12</count>
+    <mean>71.88</mean>
+    <min>35.5</min>
+    <max>95.0</max>
+  </summary>
+  <branches>
+    <branch name="CE">
+      <count>3</count>
+      <mean>61.17</mean>
+      <min>38.0</min>
+      <max>81.0</max>
+    </branch>
+    <branch name="CSE">
+      <count>3</count>
+      <mean>87.67</mean>
+      <min>83.5</min>
+      <max>91.0</max>
+    </branch>
+    <branch name="ECE">
+      <count>3</count>
+      <mean>82.0</mean>
+      <min>72.0</min>
+      <max>95.0</max>
+    </branch>
+    <branch name="ME">
+      <count>3</count>
+      <mean>56.67</mean>
+      <min>35.5</min>
+      <max>76.5</max>
+    </branch>
+  </branches>
+  <students threshold="75.0">
+    <student id="1" above_threshold="true">
+      <name>Aarav Mehta</name>
+      <branch>CSE</branch>
+      <score>88.5</score>
+      <status>Pass</status>
+    </student>
+    <student id="2" above_threshold="false">
+      <name>Diya Sharma</name>
+      <branch>ECE</branch>
+      <score>72.0</score>
+      <status>Pass</status>
+    </student>
+    <student id="3" above_threshold="false">
+      <name>Rohan Verma</name>
+      <branch>ME</branch>
+      <score>35.5</score>
+      <status>Fail</status>
+    </student>
+    <student id="4" above_threshold="true">
+      <name>Sneha Patel</name>
+      <branch>CSE</branch>
+      <score>91.0</score>
+      <status>Pass</status>
+    </student>
+    <student id="5" above_threshold="false">
+      <name>Karan Singh</name>
+      <branch>CE</branch>
+      <score>64.5</score>
+      <status>Pass</status>
+    </student>
+    <student id="6" above_threshold="true">
+      <name>Ishita Rao</name>
+      <branch>ECE</branch>
+      <score>79.0</score>
+      <status>Pass</status>
+    </student>
+    <student id="7" above_threshold="false">
+      <name>Vivek Kumar</name>
+      <branch>ME</branch>
+      <score>58.0</score>
+      <status>Pass</status>
+    </student>
+    <student id="8" above_threshold="true">
+      <name>Meera Nair</name>
+      <branch>CSE</branch>
+      <score>83.5</score>
+      <status>Pass</status>
+    </student>
+    <student id="9" above_threshold="false">
+      <name>Arjun Das</name>
+      <branch>CE</branch>
+      <score>38.0</score>
+      <status>Fail</status>
+    </student>
+    <student id="10" above_threshold="true">
+      <name>Pooja Joshi</name>
+      <branch>ECE</branch>
+      <score>95.0</score>
+      <status>Pass</status>
+    </student>
+    <student id="11" above_threshold="true">
+      <name>Manish Yadav</name>
+      <branch>ME</branch>
+      <score>76.5</score>
+      <status>Pass</status>
+    </student>
+    <student id="12" above_threshold="true">
+      <name>Tanvi Gupta</name>
+      <branch>CE</branch>
+      <score>81.0</score>
+      <status>Pass</status>
+    </student>
+  </students>
+</report>

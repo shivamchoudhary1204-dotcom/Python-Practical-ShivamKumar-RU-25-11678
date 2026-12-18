@@ -1,0 +1,34 @@
+Welcome to City Central Library
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   Title or author keyword:   9780132350884 | Clean Code                       | Robert C. Martin     | 2/2 available
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   Member ID:   Book ISBN:   Book issued. Due date: 01-Jan-2027
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   Member ID:   Book ISBN:   Book issued. Due date: 01-Jan-2027
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   Member ID:   Book ISBN:   Days since issue (Enter = return today):   Book returned. Late by 6 day(s); fine Rs. 12.00
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   Member ID:   M002 | Neha Gupta     | borrowed: 0/3 | fine due: Rs. 12.00
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   Member ID:   Book ISBN:   [Error] No book with ISBN 123 in the catalog.
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice:   08:24:30 ADD_BOOK  member=-     isbn=9780132350884  Clean Code
+  08:24:30 ADD_BOOK  member=-     isbn=9780262033848  Introduction to Algorithms
+  08:24:30 ADD_BOOK  member=-     isbn=9780134685991  Effective Java
+  08:24:30 ADD_BOOK  member=-     isbn=9780596517748  JavaScript: The Good Parts
+  08:24:30 ADD_BOOK  member=-     isbn=9781491946008  Fluent Python
+  08:24:30 REGISTER  member=M001  isbn=-              Shivam Kumar
+  08:24:30 REGISTER  member=M002  isbn=-              Neha Gupta
+  08:24:30 ISSUE     member=M001  isbn=9780132350884  due 2027-01-01
+  08:24:30 ISSUE     member=M002  isbn=9780262033848  due 2027-01-01
+  08:24:30 RETURN    member=M002  isbn=9780262033848  6 day(s) late, fine Rs. 12.00
+
+1.Catalog 2.Search 3.Register member 4.Issue 5.Return 6.Pay fine 7.Member status 8.Transaction log 9.Set loan days (now 14) 0.Exit
+Choice: Thank you for visiting the library!

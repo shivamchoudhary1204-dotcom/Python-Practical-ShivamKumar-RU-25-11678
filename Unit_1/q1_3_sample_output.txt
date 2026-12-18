@@ -1,0 +1,30 @@
+Immutable Student Gradebook Analytics
+Number of students (Enter to use 5 sample students): Using sample data.
+
+======================================================================================
+                                  STUDENT GRADEBOOK                                   
+======================================================================================
+Roll   Name              Maths  Physi  Chemi  Progr   Total       %  Grade
+--------------------------------------------------------------------------------------
+101    Aarav Singh          88     92     79     85     344   86.00      B
+102    Diya Sharma          72     65     70     78     285   71.25      C
+103    Rohan Verma          35     48     52     40     175   43.75      D
+104    Sneha Patel          95     91     97     99     382   95.50      A
+105    Karan Yadav          58     62     45     66     231   57.75      D
+--------------------------------------------------------------------------------------
+Class topper   : Sneha Patel (Roll 104) - 382/400 (95.50%)
+Lowest scorer  : Rohan Verma (Roll 103) - 175/400 (43.75%)
+Subject-wise averages:
+  Maths       :  69.60
+  Physics     :  71.60
+  Chemistry   :  68.60
+  Programming :  73.60
+Passed all subjects (>= 40 in each): 4 of 5
+
+RANK LIST (by percentage)
+Rank  Roll   Name              Total        %  Grade
+1     104    Sneha Patel         382    95.50      A
+2     101    Aarav Singh         344    86.00      B
+3     102    Diya Sharma         285    71.25      C
+4     105    Karan Yadav         231    57.75      D
+5     103    Rohan Verma         175    43.75      D
